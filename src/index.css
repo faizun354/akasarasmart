@@ -1,0 +1,96 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Quicksand", "Nunito Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Quicksand", sans-serif;
+  --font-body: "Nunito Sans", sans-serif;
+  
+  --color-brand-primary: #102a54;
+  --color-brand-primary-container: #1b3e70;
+  --color-brand-on-primary: #ffffff;
+  --color-brand-secondary: #b1832b;
+  --color-brand-secondary-container: #dfb45b;
+  --color-brand-on-secondary: #ffffff;
+  --color-brand-tertiary: #006b27;
+  --color-brand-tertiary-container: #008733;
+  --color-brand-on-tertiary: #ffffff;
+  --color-brand-bg: #f7fafc;
+  --color-brand-surface-lowest: #ffffff;
+  --color-brand-surface-low: #f1f4f8;
+  --color-brand-surface-container: #e7ecf2;
+  --color-brand-surface-container-high: #dde3ec;
+  --color-brand-surface-container-highest: #d2dae5;
+  --color-brand-outline: #5a667a;
+}
+
+/* Custom CSS Styles from spec */
+.aksara-shadow {
+  text-shadow: 4px 4px 0px rgba(16, 42, 84, 0.1);
+}
+
+.card-3d {
+  box-shadow: 0 8px 0px 0px #d2dae5;
+  transition: all 0.2s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.card-3d:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 0px 0px #d2dae5;
+}
+
+.card-3d:active {
+  transform: translateY(4px);
+  box-shadow: 0 2px 0px 0px #d2dae5;
+}
+
+.btn-3d-primary {
+  box-shadow: 0 6px 0px 0px #061227;
+}
+
+.btn-3d-secondary {
+  box-shadow: 0 6px 0px 0px #7f5b1a;
+}
+
+.btn-3d:active {
+  transform: translateY(4px);
+  box-shadow: 0 0px 0px 0px transparent;
+}
+
+.login-card {
+  box-shadow: 0 20px 50px rgba(16, 42, 84, 0.15);
+}
+
+.tv-focus:focus {
+  outline: 8px solid #dfb45b;
+  transform: scale(1.03);
+  transition: all 0.2s ease-in-out;
+}
+
+.floating-icon {
+  animation: float 6s ease-in-out infinite;
+}
+
+.floating-icon-delayed {
+  animation: float 6s ease-in-out infinite;
+  animation-delay: -3s;
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-10px); }
+}
+
+/* Keyframes for simple shake */
+@keyframes shake {
+  0%, 100% { transform: translateX(0); }
+  25% { transform: translateX(-8px); }
+  75% { transform: translateX(8px); }
+}
+
+.animate-shake {
+  animation: shake 0.2s ease-in-out 2;
+}
+
+body {
+  background: linear-gradient(135deg, #f7fafc 0%, #e8edf4 100%);
+}

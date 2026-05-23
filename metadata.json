@@ -1,0 +1,6 @@
+{
+  "name": "Aksara Jawa Smart Learning",
+  "description": "Media pembelajaran interaktif Aksara Jawa berbasis Smart TV untuk sekolah dasar, dengan materi, latihan interaktif, AI koreksi tulisan, dan bantuan belajar.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
